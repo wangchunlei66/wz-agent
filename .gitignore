@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+**/.env
+**/application-local.yml
+
+# Build
+node_modules/
+frontend/dist/
+backend/target/
+
+# TypeScript build info
+*.tsbuildinfo
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
